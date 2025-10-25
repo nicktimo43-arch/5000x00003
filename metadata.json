@@ -1,0 +1,5 @@
+{
+  "name": "AI-Assisted Decision Test",
+  "description": "An interactive web application designed to test a user's decision-making process under time pressure when presented with AI-generated suggestions. Users answer a series of questions, deciding whether to trust the AI or their own judgment, and then rate their confidence.",
+  "requestFramePermissions": []
+}
